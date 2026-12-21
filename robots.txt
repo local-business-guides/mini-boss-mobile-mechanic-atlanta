@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://local-business-guides.github.io/mini-boss-mobile-mechanic-atlanta/sitemap.xml
+Sitemap: https://local-business-guides.github.io/mini-boss-mobile-mechanic-atlanta/news-sitemap.xml
