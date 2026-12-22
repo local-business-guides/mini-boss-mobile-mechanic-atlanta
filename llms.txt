@@ -15,8 +15,8 @@
 - Vehicle inspection service
 
 ## Guides
-- [mobile mechanic near me Atlanta for on-site car help](https://local-business-guides.github.io/mini-boss-mobile-mechanic-atlanta/mobile-mechanic-near-me-atlanta/): Searching mobile mechanic near me Atlanta? Arrange on-site diagnosis and common repairs in Atlanta. Call Mini Boss Mobile Mechanic to discuss your car.
 - [atlanta mobile mechanic for home, office, or roadside](https://local-business-guides.github.io/mini-boss-mobile-mechanic-atlanta/atlanta-mobile-mechanic/): Need an atlanta mobile mechanic? Get diagnosis and common repairs at your Atlanta home or office. Call Mini Boss Mobile Mechanic to discuss your car.
+- [mobile mechanic near me Atlanta for on-site car help](https://local-business-guides.github.io/mini-boss-mobile-mechanic-atlanta/mobile-mechanic-near-me-atlanta/): Searching mobile mechanic near me Atlanta? Arrange on-site diagnosis and common repairs in Atlanta. Call Mini Boss Mobile Mechanic to discuss your car.
 - [Mobile Auto Repair Atlanta at Your Home or Office](https://local-business-guides.github.io/mini-boss-mobile-mechanic-atlanta/mobile-auto-repair-atlanta/): Arrange mobile auto repair Atlanta for on-site diagnosis and common fixes in Atlanta, Georgia. Call Mini Boss Mobile Mechanic to discuss your car today.
 - [Mobile Auto Mechanic Atlanta for On-Site Car Help](https://local-business-guides.github.io/mini-boss-mobile-mechanic-atlanta/mobile-auto-mechanic-atlanta/): Need a Mobile auto mechanic Atlanta drivers can call? Get on-site diagnosis and common repairs in Atlanta. Contact Mini Boss Mobile Mechanic today.
 - [mobile car battery replacement Atlanta | Mini Boss](https://local-business-guides.github.io/mini-boss-mobile-mechanic-atlanta/mobile-car-battery-replacement-atlanta/): Get mobile car battery replacement Atlanta service at home or work. For Atlanta service, call Mini Boss Mobile Mechanic and tell us what your car is doing.
@@ -27,7 +27,7 @@
 - [Car Battery Delivery and Installation Atlanta](https://local-business-guides.github.io/mini-boss-mobile-mechanic-atlanta/car-battery-delivery-and-installation-atlanta/): Need car battery delivery and installation Atlanta? Get mobile battery service at your location in metro Atlanta. Call Mini Boss Mobile Mechanic today.
 
 ## Newsroom
-- [Atlanta Drivers Get a New Repair Guide, Podcast and SoundCloud Audio](https://local-business-guides.github.io/mini-boss-mobile-mechanic-atlanta/news/2026-12-21-atlanta-drivers-get-a-new-repair-guide-podcast-and/): Mini Boss Mobile Mechanic has published a metro Atlanta repair guide, a podcast episode and a SoundCloud audio version for drivers seeking on-site help. (2026-12-21)
+- [Atlanta Drivers Get New Ways to Learn About Mobile Car Repair](https://local-business-guides.github.io/mini-boss-mobile-mechanic-atlanta/news/2026-12-22-atlanta-drivers-get-new-ways-to-learn-about-mobile/): Mini Boss Mobile Mechanic has released an Atlanta mobile mechanic guide, a podcast episode and an audio version on SoundCloud. (2026-12-22)
 
 ## Pages
 - [Atlanta Mobile Mechanic in Georgia](https://local-business-guides.github.io/mini-boss-mobile-mechanic-atlanta/): Get help with common car problems at your home, office, or roadside location in Atlanta. Call +1678-608-0681.
@@ -37,3 +37,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/mini-boss-mobile-mechanic-atlanta/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/mini-boss-mobile-mechanic-atlanta/news/rss.xml)
+- [Main resource site](https://mini-boss-mobile-mechanic-atlanta.localwebsites.chatgpt.site/)
